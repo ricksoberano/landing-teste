@@ -55,7 +55,7 @@
         "name": "Soluções",
         "itemListElement": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aulas e tutoriais", "description": "Passo a passo, rápido e acessível, com as ferramentas usadas em vendas digitais." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consultoria de tela aberta", "description": "Consultoria por Google Meet: pergunte tudo o que quiser por 3 horas." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consultoria de tela aberta", "description": "Consultoria por Google Meet: pergunte tudo o que quiser por até 3 horas." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistema de vendas", "description": "Anúncios de prospecção, automações de atendimento, rastreamento de leads, remarketing e relatórios sob medida." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Comunidade Lab de Vendas", "description": "Comunidade para empreendedores individuais que precisam de ajuda nas vendas e na gestão." } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Treine comigo", "description": "Treinamento técnico para o time de marketing e vendas da sua empresa." } }
@@ -556,6 +556,69 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 
 /* Foto do Sobre mim acima da textura do site (foto limpa) */
 .sobre-foto img { z-index: 32; }
+/* Troca de lugar (29/11): etiqueta sozinha no topo, serviços logo abaixo, WhatsApp depois */
+.hero-etiqueta { display: flex; justify-content: center; padding-block: 64px 24px; }
+.hero-etiqueta .imagem { min-height: 0; padding-block: 0; }
+.contato { padding-block: 48px 104px; }
+.servicos { padding-top: 72px; }
+.contato .imagem { min-height: 0; }
+@media (max-width: 860px) {
+  .hero-etiqueta { padding-block: 40px 8px; }
+  .contato { padding-block: 24px 72px; }
+  .contato .imagem { padding-block: 0; }
+}
+.so-botao { display: grid; gap: 14px; justify-items: center; width: 100%; max-width: 460px; justify-self: center; }
+.so-botao .botao { width: 100%; padding-block: 22px; font-size: 16px; }
+.so-botao .detalhes { text-align: center; }
+/* Cartão 1 em destaque: degradê amarelo (sem borda luminosa) */
+.grade li.destaque .servico { background: linear-gradient(150deg, rgba(255,210,31,0.38) 0%, rgba(255,210,31,0.12) 45%, rgba(3,26,27,0.85) 100%); border-color: rgba(255,210,31,0.25); border-left-color: #FFD21F; }
+.grade li.destaque .servico::before { background: radial-gradient(circle, rgba(255,210,31,0.35), transparent 70%); opacity: 0.7; }
+.grade li.destaque .servico:hover { border-color: rgba(255,210,31,0.6); box-shadow: 0 18px 40px rgba(0,0,0,0.45), 0 0 40px rgba(255,210,31,0.2); }
+.quebra-cel { display: none; }
+@media (max-width: 860px) { .quebra-cel { display: inline; } }
+.ie-pilulas { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; justify-items: start; }
+.ie-pilulas li { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(119,226,225,0.35); background: rgba(119,226,225,0.08); font-weight: 700; font-size: 15px; color: #fff; margin: 0; }
+.ie-pilulas li::before { display: none !important; content: none !important; }
+.ie-pilulas svg { flex: none; color: #77E2E1; }
+.ie .ie-pilulas { margin: 0 0 30px; }
+.ie .ie-publico-titulo { font-family: "Anton", var(--display); text-transform: uppercase; font-size: 26px; line-height: 1.1; color: #fff; margin: 0 0 14px; }
+.ie .ie-publico-titulo em { font-style: normal; color: #77E2E1; }
+.ie .ie-publico li { display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; }
+.ie .ie-publico li::before { display: none; content: none; }
+.ie-publico .ie-emoji { font-size: 26px; line-height: 1; flex: none; }
+.ie-publico strong { display: block; font-size: 16px; color: #fff; margin-bottom: 2px; }
+.ie-publico span:not(.ie-emoji) { font-size: 15px; color: #c8e6e6; }
+/* Só no computador: frase sozinha à esquerda, etiqueta em cima do botão */
+.etq-pc { display: none; }
+@media (min-width: 861px) {
+  .contato .imagem .etiqueta-sombra { display: none; }
+  .contato .imagem { min-height: 0; }
+  .contato .imagem .chamada { font-size: clamp(26px, 2.8vw, 34px); max-width: 20ch; }
+  .so-botao .etq-pc { display: inline-block; margin-bottom: 18px; }
+  .so-botao .etiqueta .logo { width: clamp(150px, 15vw, 200px); }
+  .so-botao .fita { width: 80px; height: 24px; }
+}
+/* Computador: bloco único e organizado (frase + etiqueta + botão) */
+@media (min-width: 861px) {
+  .contato { max-width: 1000px; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center;
+    margin: 48px auto 104px; padding: 48px 56px;
+    background: linear-gradient(160deg, rgba(3,26,27,0.55), rgba(3,26,27,0.85));
+    border: 1px solid rgba(215,248,255,0.14); border-left: 3px solid #d7f8ff; border-radius: 4px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45), 0 0 60px rgba(119,226,225,0.08); }
+  .contato .imagem { align-items: flex-start; padding: 0; }
+  .contato .imagem::before { display: none; }
+  .contato .imagem .chamada { text-align: left; max-width: 18ch; margin: 0; text-shadow: none; }
+  .contato .so-botao { max-width: 400px; justify-self: end; gap: 12px; }
+  .so-botao .etq-pc { margin-bottom: 8px; }
+  .so-botao .etiqueta .logo { width: 160px; }
+  .so-botao .fita { width: 66px; height: 20px; }
+}
+.ie .ie-sub-lista { margin: 10px 0 0; gap: 6px; }
+.ie .ie-sub-lista li { padding: 0 0 0 18px; background: none; border: 0; font-size: 15px; color: #d7f8ff; }
+.ie .ie-sub-lista li::before { left: 2px; top: 9px; width: 6px; height: 6px; box-shadow: none; background: #FFD21F; }
+.ie .botao-mini { display: flex; width: max-content; margin: 8px 0 4px; padding: 9px 18px; font-size: 12px; letter-spacing: 0.14em; box-shadow: none; }
+.servicos-topo h2 em { color: #ffffff !important; }
+.servico-texto strong .amarelo { color: #FFD21F; }
 </style>
 </head>
 <body>
@@ -584,7 +647,22 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
   <p class="subtitulo">As novas tecnologias de dados trabalhando para as suas vendas</p>
 </header>
 
-<main class="hero gutter">
+<main class="servicos gutter" id="servicos" aria-labelledby="servicos-titulo">
+  <div class="servicos-topo">
+    <div class="hud"><span>Serviços<i>//</i>Testados na prática</span><span class="pag">02 / 03</span></div>
+    <h2 id="servicos-titulo">Como posso <em>te ajudar</em></h2>
+    <p>Toque em uma das opções <br class="quebra-cel">para conhecer minhas soluções.</p>
+  </div>
+  <ul class="grade">
+    <li class="destaque"><button class="servico" type="button" data-servico="0"><span class="cab"><span class="num">01</span></span><span class="servico-texto"><strong><span class="amarelo">Aula:</span> anúncios direto pelo WhatsApp</strong>clique aqui para acessar</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
+    <li><button class="servico" type="button" data-servico="1"><span class="cab"><span class="num">02</span></span><span class="servico-texto"><strong>Consultoria de tela aberta</strong>pergunte tudo o que quiser por até 3 horas</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
+    <li><button class="servico" type="button" data-servico="2"><span class="cab"><span class="num">03</span></span><span class="servico-texto"><strong>Laboratório de Vendas</strong>para empreendedores individuais</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
+    <li><button class="servico" type="button" data-servico="3"><span class="cab"><span class="num">04</span></span><span class="servico-texto"><strong>Serviços para empresas</strong>soluções digitais para o seu negócio</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
+    <li><button class="servico" type="button" data-servico="4"><span class="cab"><span class="num">05</span></span><span class="servico-texto"><strong>Meus treinamentos</strong>aulas e tutoriais simples e acessíveis</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
+  </ul>
+</main>
+
+<section class="hero contato gutter" id="contato" aria-label="Fale comigo pelo WhatsApp">
   <div class="imagem">
     <span class="etiqueta-sombra"><span class="etiqueta vazada" style="--logo:url('logo-rick.png')"><img class="logo" src="logo-rick.png" alt="Rick Ribeiro" width="500" height="221"></span><span class="fita e" aria-hidden="true"></span><span class="fita d" aria-hidden="true"></span></span>
     <p class="chamada">Vamos falar sobre as suas vendas?! <em>Converse comigo direto pelo WhatsApp.</em></p>
@@ -593,34 +671,12 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
   <div class="lado">
     
 
-    <form class="cartao" id="form" novalidate>
-      <div class="campo"><label for="email">Seu e-mail</label>
-        <input type="email" id="email" name="email" autocomplete="email" maxlength="120" placeholder="Seu melhor e-mail" required></div>
-      <label class="lgpd" for="aceite">
-        <input type="checkbox" id="aceite" required>
-        <span>Pela LGPD, precisamos da sua autorização. Ao marcar, você concorda em se comunicar com nossa empresa por e-mail ou WhatsApp.</span>
-      </label>
+    <div class="so-botao" id="form">
+      <span class="etiqueta-sombra etq-pc" aria-hidden="true"><span class="etiqueta vazada" style="--logo:url('logo-rick.png')"><img class="logo" src="logo-rick.png" alt="" width="500" height="221"></span><span class="fita e" aria-hidden="true"></span><span class="fita d" aria-hidden="true"></span></span>
+      <a class="botao" id="enviar" href="https://wa.me/556399457700?text=Ol%C3%A1%2C%20Rick%21%20Vim%20pelo%20seu%20site%20e%20quero%20falar%20sobre%20as%20minhas%20vendas.">Quero falar no WhatsApp</a>
       <p class="detalhes"><a href="#privacidade" data-ie="privacidade">Veja a Política de Privacidade</a></p>
-      <p class="erro" id="erro" hidden></p>
-      <button class="botao" type="submit" id="enviar">Quero falar no WhatsApp</button>
-      <p class="aviso"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 1 21h22L12 2Zm1 15h-2v-2h2v2Zm0-4h-2V9h2v4Z"/></svg>Você será levado para o WhatsApp com uma mensagem pronta. É só enviar.</p>
-    </form>
+    </div>
   </div>
-</main>
-
-<section class="servicos gutter" id="servicos" aria-labelledby="servicos-titulo">
-  <div class="servicos-topo">
-    <div class="hud"><span>Serviços<i>//</i>Testados na prática</span><span class="pag">02 / 03</span></div>
-    <h2 id="servicos-titulo">Como posso <em>te ajudar</em></h2>
-    <p>Toque em uma das opções para conhecer minhas soluções.</p>
-  </div>
-  <ul class="grade">
-    <li><button class="servico" type="button" data-servico="0"><span class="cab"><span class="num">01</span></span><span class="servico-texto"><strong>Aulas e tutoriais</strong>passo a passo, rápido e acessível</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
-    <li><button class="servico" type="button" data-servico="1"><span class="cab"><span class="num">02</span></span><span class="servico-texto"><strong>Consultoria de tela aberta</strong>pergunte tudo o que quiser por 3 horas</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
-    <li><button class="servico" type="button" data-servico="2"><span class="cab"><span class="num">03</span></span><span class="servico-texto"><strong>Sistema de vendas</strong>pensado para o seu negócio</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
-    <li><button class="servico" type="button" data-servico="3"><span class="cab"><span class="num">04</span></span><span class="servico-texto"><strong>Comunidade Lab de Vendas</strong>para empreendedores individuais</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
-    <li><button class="servico" type="button" data-servico="4"><span class="cab"><span class="num">05</span></span><span class="servico-texto"><strong>Treine comigo</strong>seu time de marketing e vendas</span><span class="saiba">Saiba mais <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6z"/></svg></span></button></li>
-  </ul>
 </section>
 
 <section class="sobre gutter" id="sobre" aria-labelledby="sobre-titulo">
@@ -639,7 +695,7 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 <footer class="rodape gutter" id="privacidade" hidden>
   <h2>Política de Privacidade</h2>
   <h3>Quem é o responsável</h3><p>Rick Ribeiro Ads. Fale comigo pelo WhatsApp desta página.</p>
-  <h3>Quais dados guardamos</h3><ul><li>Seu e-mail</li><li>De onde veio a sua visita (anúncio ou busca)</li><li>Dados do aparelho usado para acessar a página</li></ul>
+  <h3>Quais dados guardamos</h3><ul><li>De onde veio a sua visita (anúncio ou busca)</li><li>Dados do aparelho usado para acessar a página</li></ul>
   <h3>Para que usamos</h3><p>Para atender você e medir a qualidade dos nossos anúncios. Para essa medição, os dados são enviados de forma protegida ao Facebook (Meta) e ao Google.</p>
   <h3>Cookies e pixel</h3><p>Usamos cookies e o pixel da Meta para saber como você chegou até a página e medir os resultados dos anúncios. Também usamos a tag do Google (Google Ads e Google Analytics) para medir as visitas e os resultados dos anúncios e criar públicos de remarketing. Usamos ainda o Microsoft Clarity para entender, de forma anônima, como as pessoas rolam e tocam na página (mapas de calor e gravações da navegação). O que você digita fica escondido.</p>
   <h3>O que não fazemos</h3><p>Não vendemos seus dados.</p>
@@ -726,7 +782,7 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
     var d = {
       nome: "",
       telefone: "",
-      email: document.getElementById("email").value.trim().toLowerCase(),
+      email: "",
       codigo_visita: codigo,
       origem: descobrirOrigem(o, ref),
       gclid: o.gclid || "", gbraid: o.gbraid || "", wbraid: o.wbraid || "",
@@ -746,7 +802,6 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 
   function mostrar() { pre.textContent = JSON.stringify(montar(), null, 2); }
   mostrar();
-  ["email"].forEach(function (id) { document.getElementById(id).addEventListener("input", mostrar); });
 
   document.querySelectorAll("[data-sim]").forEach(function (b) {
     b.addEventListener("click", function () {
@@ -761,7 +816,8 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
   var erro = document.getElementById("erro");
   function falha(msg) { erro.textContent = msg; erro.hidden = false; }
 
-  document.getElementById("form").addEventListener("submit", function (ev) {
+  var formulario = document.querySelector("form#form");
+  if (formulario) formulario.addEventListener("submit", function (ev) {
     ev.preventDefault();
     erro.hidden = true;
     var d = montar();
@@ -810,31 +866,33 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 (function () {
   // Textos provisórios dos serviços (enquanto a IA não está ligada)
   var SERVICOS = [
-    { titulo: "Aulas e tutoriais", sub: "passo a passo, rápido e acessível",
-      intro: "Conhecimento curto e direto, onde eu te ensino exatamente as ferramentas que eu utilizo para vendas digitais.",
-      lista_titulo: "O que você vai encontrar por aqui",
-      lista: ["Você já faz anúncios para WhatsApp?! Saiba porque você atrai leads ruins. E aprenda a atrair somente leads qualificados", "Para marqueteiros: mapa explicando meu fluxo de vendas pelo WhatsApp de ponta a ponta", "Você sabe programar?! Tenha acesso ao meu fluxo de vendas via código (copia e cola)", "Diretriz do criativo que vende: a Meta é a vendedora perfeita, mas ela precisa do \"panfleto\" correto"],
-      fim_titulo: "Para quem é", fim: "Quem já atua no digital e precisa daquela informação rápida, com passo a passo de conhecimento técnico direcionado em alguma área." },
-    { titulo: "Consultoria de tela aberta", sub: "pergunte tudo o que quiser por 3 horas",
+    { titulo: "Aula: anúncios direto pelo WhatsApp", sub: "clique aqui para acessar",
+      intro: "Aprenda a impulsionar anúncios direto pelo WhatsApp e atrair *novos clientes na sua cidade ou além*. Os anúncios patrocinados aparecem no Instagram, Facebook e outros apps, *sem você precisar ter NENHUMA rede social*.",
+      publico_titulo: "Feito para quem *não é da internet*",
+      publico: [["🏪", "Tem um comércio ou vende em casa", "Doces, roupas, cosméticos, artesanato, comida, móveis usados..."], ["🛠️", "Presta um serviço", "Jardineiro, manicure, eletricista, costureira, professor particular..."], ["📵", "Não tem (nem quer ter) rede social", "Tudo é feito pelo WhatsApp Business, que você já sabe usar."], ["🤝", "Acha tudo isso complicado", "Eu mostro tela por tela, onde tocar. Sem palavra difícil."]],
+      pilulas: [["play", "2 aulas em vídeo simplificadas"], ["doc", "2 guias com passo a passo rápido"], ["prancheta", "Prompts prontos para copiar e colar"]],
+      lista_titulo: "", lista: [], fim_titulo: "", fim: "",
+      botao: { texto: "Acessar a página de aula", link: "https://rickribeiroads.com/aulawhatsapp" } },
+    { titulo: "Consultoria de tela aberta", sub: "pergunte tudo o que quiser por até 3 horas",
       intro: "Uma consultoria por Google Meet. Você me mostra o seu negócio e suas principais dificuldades. Eu respondo tudo o que você perguntar, tiro todas as suas dúvidas na prática, sem esconder nada, ensinando com a tela aberta.",
       lista_titulo: "Como funciona",
-      lista: ["Agendamos o melhor dia e hora pra você", "Fazemos uma chamada de vídeo por 3 horas", "Usamos esse tempo para os assuntos que você quiser", "Te dou um acompanhamento de 30 dias tirando outras dúvidas que surgirem por WhatsApp"],
+      lista: ["Agendamos o melhor dia e hora pra você", "Fazemos uma chamada de vídeo por até 3 horas", "Usamos esse tempo para os assuntos que você quiser", "Te dou um acompanhamento de 30 dias tirando outras dúvidas que surgirem por WhatsApp"],
       fim_titulo: "Para quem é", fim: "Para quem já tem bagagem teórica, já consumiu conteúdos diversos, já está testando as coisas por conta própria, mas ainda tem dúvidas práticas sobre algumas coisas. E precisa fazer perguntas diretamente a alguém que tem experiência prática." },
-    { titulo: "Sistema de vendas", sub: "pensado para o seu negócio",
-      intro: "Um sistema montado sob medida para vender o seu produto/serviço: anúncios de prospecção, automações de atendimento, rastreamento de leads, remarketing, captura e tratamento de dados e relatórios de análise de dados.",
-      lista_titulo: "Sistema de 4 pilares",
-      lista: ["Criamos anúncios testados e validados que prospectam clientes compradores", "Otimizamos os processos de venda (automações de atendimento, bots, CRM...)", "Fazemos um rastreamento dos leads, captura de dados que viram inteligência acumulativa para os anúncios", "Armazenamos e tratamos os dados capturados para relatórios de análise e devolução de inteligência para os anúncios"],
-      fim_titulo: "Para quem é", fim: "Empresários com operações robustas e time de vendas, que já investem valores consideráveis em anúncios e desejam obter melhores resultados." },
-    { titulo: "Comunidade Lab de Vendas", sub: "para empreendedores individuais",
-      intro: "O *Laboratório de Vendas* é uma comunidade criada para empreendedores individuais que precisam de ajuda nas vendas e gestão dos seus negócios.",
-      lista_titulo: "O que você acessa na comunidade",
-      lista: ["Eu vou programar um anúncio de prospecção para captar clientes para você. Isso mesmo! Você entra com a verba, eu faço o anúncio e você começa a receber os clientes", "Além disso, você vai acessar nosso encontro online mensal. Uma sala no Google Meet sempre com um novo especialista tirando dúvidas dos membros e ensinando algo de valor sobre negócios", "Acesso a todos os encontros gravados, com aulas práticas sobre os mais diversos assuntos do empreendedorismo"],
+    { titulo: "Laboratório de Vendas", sub: "para empreendedores individuais",
+      intro: "O *Laboratório de Vendas* é um programa criado para empreendedores individuais que precisam de ajuda nas vendas e gestão dos seus negócios.",
+      lista_titulo: "O que você acessa nesse programa",
+      lista: ["Eu vou programar um anúncio de prospecção para captar clientes para você. Isso mesmo! Você entra com a verba, eu faço o anúncio e você começa a receber os clientes", "Além disso, você terá acesso ao nosso encontro online mensal. Uma sala no Google Meet sempre com um novo especialista tirando dúvidas dos membros e ensinando algo de valor sobre negócios", "Acesso a todos os encontros gravados, com aulas práticas sobre os mais diversos assuntos do empreendedorismo"],
       fim_titulo: "Para quem é", fim: "Empreendedores individuais que querem expandir, e que podem investir um pouco de dinheiro mensalmente para o crescimento do seu negócio." },
-    { titulo: "Treine comigo", sub: "seu time de marketing e vendas",
-      intro: "Treinamento técnico para a pessoa ou a equipe que cuida do seu marketing e vendas, internamente na sua empresa.",
-      lista_titulo: "Como funciona",
-      lista: ["Fazemos um diagnóstico da sua operação. Qual a sua realidade, quem é seu time, como tudo funciona no dia a dia, suas dificuldades e objetivos", "Criamos um treinamento personalizado para a realidade do seu time. Nada genérico! Ferramentas práticas pra corrigir o que não funciona e otimizar o que já dá certo", "O treinamento vai de ponta a ponta. Desde a criação de anúncios nas principais plataformas da web, até ferramentas de atendimento dos clientes e análise de dados e relatórios", "Depois disso, acompanhamos seu time por um tempo, monitorando os resultados"],
-      fim_titulo: "Para quem é", fim: "Para empresas que têm um colaborador responsável técnico de marketing ou uma equipe interna de marketing e vendas, e desejam qualificá-los com as principais ferramentas de vendas do universo digital." }
+    { titulo: "Serviços para empresas", sub: "soluções digitais para o seu negócio",
+      intro: "Sistemas montados sob medida, com as novas tecnologias de I.A, para otimizar processos de vendas e marketing estratégico da sua empresa.",
+      lista_titulo: "Método de 4 pilares",
+      lista: ["Anúncios testados e validados que prospectam +compradores na Web", "Automatização dos processos de atendimento (Agentes I.A, bots, CRM e etc...)", "Captura de leads, rastreamento de origem e jornada do cliente", "Armazenamos e tratamento de dados para análise e \"remarketing\""],
+      fim_titulo: "Para quem é", fim: "Empresários com operações robustas e time de vendas, que já investem valores consideráveis em anúncios e desejam obter melhores resultados." },
+    { titulo: "Meus treinamentos", sub: "aulas e tutoriais simples e acessíveis",
+      intro: "Conhecimento curto e direto, onde eu te ensino exatamente o que você precisa pra resolver problemas pontuais, de forma simples e acessível.",
+      lista_titulo: "O que você vai encontrar por aqui",
+      lista: ["Para profissionais da área: mapas práticos explicando, de ponta a ponta, como eu monto minhas próprias soluções digitais", "Você sabe programar?! Tenha acesso aos meus fluxos de vendas prontos, via código (copia e cola)", "Para iniciantes: Você já faz anúncios por conta própria e está esbarrando em pequenas dificuldades?! Eu já testei DE TUDO e te mostro os pequenos detalhes chatos que não te contaram", ["Para empresários (ajuda com aqueles problemas reais, do dia a dia de toda empresa):", [["Se o comercio fechasse igual 2020, seu negócio sobreviveria?", "https://hotmart.com/pt-br/marketplace/produtos/leads-para-comercio-local"], ["Você já tentou contratar um gestor de tráfego e ele te ferrou?", "https://hotmart.com/pt-br/marketplace/produtos/guia-para-contratar-um-gestor-de-trafego"]]]],
+      fim_titulo: "Para quem é", fim: "Quem já consegue \"se virar\" no digital e precisa daquela informação rápida, com passo a passo de conhecimento técnico direcionado em alguma área." }
   ];
   var reduzir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var aberto = null;
@@ -852,11 +910,16 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
     var corpo = el("div", "ie-corpo"); corpo.appendChild(conteudo);
     p.appendChild(topo); p.appendChild(corpo);
     if (comBotao) {
+      if (typeof comBotao === "object") {
+        var rodA = el("div", "ie-rodape"); var bA = el("a", "botao", comBotao.texto); bA.href = comBotao.link;
+        rodA.appendChild(bA); p.appendChild(rodA);
+      } else {
       var rod = el("div", "ie-rodape"); rod.appendChild(el("p", "", "Ficou com alguma dúvida? Fale comigo."));
-      var b = el("a", "botao", "Quero falar no WhatsApp"); b.href = "#form";
-      b.addEventListener("click", function (e) { e.preventDefault(); if (typeof comBotao === "string") window.RR_INTERESSE = comBotao; fechar(function () {
-        var f = document.getElementById("email"); if (f) { f.scrollIntoView({ behavior: reduzir ? "auto" : "smooth", block: "center" }); setTimeout(function () { f.focus({ preventScroll: true }); }, 450); } }); });
+      var b = el("a", "botao", "Quero falar no WhatsApp");
+      var msg = typeof comBotao === "string" ? "Olá, Rick! Vim pelo seu site e tenho interesse em: " + comBotao + "." : "Olá, Rick! Vim pelo seu site e quero falar sobre as minhas vendas.";
+      b.href = "https://wa.me/556399457700?text=" + encodeURIComponent(msg);
       rod.appendChild(b); p.appendChild(rod);
+      }
     }
     document.body.appendChild(cortina); document.body.appendChild(p); document.body.style.overflow = "hidden";
     p.offsetWidth; cortina.classList.add("aberta"); p.classList.add("aberta");
@@ -875,13 +938,17 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
     c.appendChild(el("div", "ie-num", "0" + (i + 1)));
     c.appendChild(el("h2", "", s.titulo)); c.appendChild(el("p", "ie-sub", s.sub));
     var intro = el("p", "ie-intro"); intro.innerHTML = s.intro.replace(/\*([^*]+)\*/g, "<strong>$1</strong>"); c.appendChild(intro);
-    c.appendChild(el("h3", "", s.lista_titulo));
-    var ul = el("ul"); s.lista.forEach(function (t) { ul.appendChild(el("li", "", t)); }); c.appendChild(ul);
+    if (s.pilulas) { var ICONES = { play: '<path fill="currentColor" d="M7 4.5v15l13-7.5z"/>', doc: '<path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 2.9h8l4 4v14.2H6z M14 2.9v4h4 M9 12h6 M9 15.5h6"/>', prancheta: '<path fill="none" stroke="currentColor" stroke-width="1.8" d="M8 4.5H5.5v16.6h13V4.5H16 M8.5 3h7v3h-7z M8.5 11h7 M8.5 14.5h7 M8.5 18h4"/>' };
+      var pl = el("ul", "ie-pilulas"); s.pilulas.forEach(function (x) { var li = el("li"); li.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">' + ICONES[x[0]] + '</svg>'; li.appendChild(el("span", "", x[1])); pl.appendChild(li); }); c.appendChild(pl); }
+    if (s.publico) { c.appendChild(el("h3", "", "Para quem é")); var pt = el("p", "ie-publico-titulo"); pt.innerHTML = s.publico_titulo.replace(/\*([^*]+)\*/g, "<em>$1</em>"); c.appendChild(pt);
+      var pu = el("ul", "ie-publico"); s.publico.forEach(function (x) { var li = el("li"); li.appendChild(el("span", "ie-emoji", x[0])); var tx = el("div"); tx.appendChild(el("strong", "", x[1])); tx.appendChild(el("span", "", x[2])); li.appendChild(tx); pu.appendChild(li); }); c.appendChild(pu); }
+    if (s.lista.length) { c.appendChild(el("h3", "", s.lista_titulo));
+    var ul = el("ul"); s.lista.forEach(function (t) { if (Array.isArray(t)) { var li = el("li", "", t[0]); var su = el("ul", "ie-sub-lista"); t[1].forEach(function (x) { if (Array.isArray(x)) { var sl = el("li", "", x[0]); var bt = el("a", "botao botao-mini", "Acessar"); bt.href = x[1]; bt.target = "_blank"; bt.rel = "noopener"; sl.appendChild(bt); su.appendChild(sl); } else su.appendChild(el("li", "", x)); }); li.appendChild(su); ul.appendChild(li); } else ul.appendChild(el("li", "", t)); }); c.appendChild(ul); }
     if (s.fim) { c.appendChild(el("h3", "", s.fim_titulo)); c.appendChild(el("p", "", s.fim)); }
     return c;
   }
   document.querySelectorAll(".servico").forEach(function (b) {
-    b.addEventListener("click", function () { var i = +b.dataset.servico; abrir(servico(i), SERVICOS[i].titulo, b, SERVICOS[i].titulo); });
+    b.addEventListener("click", function () { var i = +b.dataset.servico; abrir(servico(i), SERVICOS[i].titulo, b, SERVICOS[i].botao || SERVICOS[i].titulo); });
   });
 
   var pol = document.getElementById("privacidade");
