@@ -42,7 +42,7 @@ src="https://www.facebook.com/tr?id=3487597731470490&ev=PageView&noscript=1"/></
 
 <style>
 :root {
-  --petroleo: #0F9494; --petroleo-escuro: #0B6F6F; --ciano: #77E2E1; --gelo: #EEF9F9; --gelo-2: #D7F8FF;
+  --petroleo: #0F9494; --petroleo-escuro: #0B6F6F; --ciano: #77E2E1; --gelo: #EEF9F9; --fundo-cor: #C3EBEB; --gelo-2: #D7F8FF;
   --tinta: #0B1F20; --suave: #4A6466; --linha: #D3E8E8; --destaque: #FF6B1A;
   --verde-wpp: #1FAF54; --verde-wpp-escuro: #168A42;
 }
@@ -216,6 +216,11 @@ p { margin: 0 0 16px; }
 .venda-geisa { margin: 22px auto 0; width: 62%; max-width: 280px; text-align: center; }
 .venda-geisa img { width: 100%; height: auto; border-radius: 18px; border: 5px solid var(--tinta); box-shadow: 0 12px 26px rgba(0,30,30,.2); position: relative; z-index: 32; }
 .venda-geisa figcaption { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--suave); margin-top: 10px; }
+@media (max-width: 859.98px) { /* no celular, os prints da Geisa ficam grandes, um abaixo do outro */
+  .telas.geisa { flex-direction: column; align-items: center; gap: 26px; }
+  .telas.geisa figure, .venda-geisa { width: 100%; max-width: 360px; }
+  .venda-geisa { margin-top: 26px; }
+}
 .reservado { display: grid; place-items: center; width: 100%; aspect-ratio: 9 / 15; border-radius: 18px; border: 3px dashed #F0A070;
   background: #FFF4EC; color: #A8400A; font-size: 14px; font-weight: 700; padding: 12px; position: relative; z-index: 32; }
 
@@ -233,7 +238,7 @@ p { margin: 0 0 16px; }
 
 /* ===== Como funciona ===== */
 .passos { display: grid; gap: 14px; margin-top: 26px; counter-reset: p; }
-.passo { position: relative; background: #fff; border-radius: 18px; padding: 20px 20px 20px 78px; box-shadow: 0 8px 24px rgba(0,60,60,.08); }
+.passo { position: relative; background: #fff; border: 2px solid var(--linha); border-radius: 18px; padding: 20px 20px 20px 78px; box-shadow: 0 8px 24px rgba(0,60,60,.08); }
 .passo::before { counter-increment: p; content: counter(p); position: absolute; left: 20px; top: 18px; width: 44px; height: 44px; border-radius: 50%;
   background: var(--tinta); color: #fff; display: grid; place-items: center; font-family: "Unbounded", sans-serif; font-weight: 900; font-size: 18px; }
 .passo > b { display: block; font-size: 19px; }
@@ -299,8 +304,12 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
   background-image: radial-gradient(rgba(15,148,148,0.09) 1px, transparent 1.4px); background-size: 7px 7px; mix-blend-mode: multiply; }
 body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 31; opacity: 0.09; mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
-section { background: radial-gradient(45% 55% at 100% 0%, rgba(119,226,225,.20), transparent 70%), #fff; }
-section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,226,225,.32), transparent 70%), var(--gelo); }
+/* Fundos alternados: uma seção branca, a próxima verde-água (26/12) */
+section { background: #fff; }
+section.fundo-gelo, .topo, .rodape { background: var(--fundo-cor); }
+.topo::before { display: none; }
+section.fundo-gelo .etiqueta, section.fundo-gelo h2 em { color: var(--petroleo-escuro); }
+section.fundo-gelo .oferta h2 em { color: var(--ciano); }
 .telas img, .sobre img, .video, .botao-wpp, .oferta, .cartao, .item, .passo { position: relative; z-index: 32; }
 
 @media (min-width: 860px) {
@@ -422,7 +431,6 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
       <figure><img src="img/prova-conversas.jpg" style="object-fit:contain; background:#fff" alt="Exemplo real: lista de conversas no WhatsApp Business com a etiqueta Anúncio Armário, 6 conversas de pessoas interessadas, com telefones e fotos protegidos"><figcaption>O resultado</figcaption></figure>
     </div>
     <p style="margin-top:22px">Pessoas que não me conheciam chamando no WhatsApp para perguntar. Só precisei disso: um anúncio simples, feito pelo celular.</p>
-    <p style="font-size:15px; color:var(--suave)">Cada um tem o seu resultado, mas o caminho é o mesmo para qualquer um.</p>
   </div>
 </section>
 
@@ -441,20 +449,8 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
   </div>
 </section>
 
-<!-- 3. Imagine -->
-<section class="fundo-gelo">
-  <div class="estreita centro">
-    <span class="etiqueta">Imagine</span>
-    <h2>Imagine <em>amanhã mesmo</em></h2>
-    <div class="imagine">
-      <p>Você abre o WhatsApp e tem mensagens de <b>gente nova</b> perguntando preço, horário e endereço.</p>
-      <p>Gente que nunca tinha ouvido falar de você, e que chegou por um anúncio que <b>você mesma fez</b>, em poucos minutos, pelo celular.</p>
-    </div>
-  </div>
-</section>
-
 <!-- 4. O que você recebe -->
-<section>
+<section class="fundo-gelo">
   <div class="caixa">
     <div class="estreita centro" style="padding:0">
       <span class="etiqueta">O que você recebe</span>
@@ -474,7 +470,7 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
 <!-- =====================================================================
      A · AÇÃO (agora sim, o preço)
      ===================================================================== -->
-<section class="fundo-gelo" id="oferta">
+<section id="oferta">
   <div class="estreita">
     <div class="oferta">
       <h2>Comece <em>hoje mesmo</em></h2>
@@ -498,32 +494,16 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
 </section>
 
 <!-- Quem vai te ensinar (veio para cá em 26/12) -->
-<section>
+<section class="fundo-gelo">
   <div class="caixa sobre">
     <img src="img/rick-celular.webp" alt="Rick Ribeiro mexendo no celular" loading="lazy">
     <div>
       <span class="etiqueta">Quem vai te ensinar</span>
       <h2>Prazer, eu sou o <em>Rick</em></h2>
-      <p style="margin-top:14px">Sou gestor de tráfego. Já atendi <b>centenas de negócios</b>, fazendo anúncios sempre focados em gerar
+      <p style="margin-top:14px">Sou profissional em marketing e vendas na cidade de Palmas&nbsp;-&nbsp;TO. Já atendi <b>centenas de negócios</b>, fazendo anúncios sempre focados em gerar
         mais clientes e mais vendas.</p>
       <p>Nessas aulas eu deixei de lado tudo o que é complicado e mostro só o caminho mais simples, o que <b>qualquer pessoa</b>
         consegue fazer com o celular na mão.</p>
-    </div>
-  </div>
-</section>
-
-<!-- 2. Como funciona a compra -->
-<section class="fundo-gelo">
-  <div class="caixa">
-    <div class="estreita centro" style="padding:0">
-      <span class="etiqueta">Como funciona a compra</span>
-      <h2>Simples, do <em>seu jeito</em></h2>
-    </div>
-    <div class="passos">
-      <div class="passo"><b>Clique no botão Comprar</b><span>Adquira as aulas direto na Hotmart.</span></div>
-      <div class="passo"><b>Quer comprar com desconto especial?</b><span>Me chame no WhatsApp. Toque no botão verde. A mensagem já vai pronta.</span></div>
-      <div class="passo"><b>Pague por Pix</b><span>Eu te mando a chave e você me envia o comprovante.</span></div>
-      <div class="passo"><b>Receba o acesso</b><span>Você entra nas aulas com <b>o seu próprio número de WhatsApp</b>. Sem senha para lembrar.</span></div>
     </div>
   </div>
 </section>
