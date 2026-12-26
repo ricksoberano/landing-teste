@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Como Fazer Anúncios Direto pelo WhatsApp · Aulas do Rick Ribeiro</title>
-<meta name="description" content="Aprenda a fazer anúncio pelo WhatsApp Business, direto do celular, e atraia clientes novos da sua cidade. Sem precisar de Instagram nem Facebook.">
+<title>Turbinar direto pelo WhatsApp · Aulas do Rick Ribeiro</title>
+<meta name="description" content="Aprenda, tela por tela, a impulsionar um anúncio direto pelo WhatsApp Business. Sem Instagram, sem Facebook, sem seguidores. Dá para começar com R$ 6 por dia.">
 <link rel="canonical" href="https://rickribeiroads.com/aulawhatsapp/">
-<meta property="og:title" content="Como Fazer Anúncios Direto pelo WhatsApp">
-<meta property="og:description" content="Passo a passo simples, direto do celular, para atrair clientes novos. Sem precisar de rede social.">
-<meta property="og:image" content="https://rickribeiroads.com/aulawhatsapp/img/capa-guia-1.jpg">
+<meta property="og:title" content="Turbinar (o botão do Insta) direto pelo WhatsApp?!">
+<meta property="og:description" content="Investi só R$ 14,36 num anúncio direto pelo WhatsApp e vendi R$ 500. Eu te mostro tela por tela como fazer.">
+<meta property="og:image" content="https://rickribeiroads.com/aulawhatsapp/img/topo-conexao-v3.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
@@ -53,10 +53,11 @@ img { max-width: 100%; display: block; }
 section { padding: 64px 0; }
 h1, h2, h3 { margin: 0; }
 h2 { font-family: "League Gothic", sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(40px, 7vw, 58px); line-height: .95; }
-h2 em, .t em { font-style: normal; color: var(--petroleo); }
+h2 em { font-style: normal; color: var(--petroleo); }
 .etiqueta { display: block; font-weight: 800; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--petroleo); margin-bottom: 10px; }
 p { margin: 0 0 16px; }
 .centro { text-align: center; }
+.lead { font-size: 20px; margin-top: 16px; }
 
 /* Botão do WhatsApp */
 .botao-wpp { display: inline-flex; align-items: center; justify-content: center; gap: 12px; width: 100%; max-width: 460px; min-height: 66px;
@@ -64,35 +65,65 @@ p { margin: 0 0 16px; }
   text-decoration: none; box-shadow: 0 6px 0 var(--verde-wpp-escuro), 0 14px 30px rgba(31,175,84,.25); transition: transform .1s; }
 .botao-wpp:active { transform: translateY(3px); box-shadow: 0 3px 0 var(--verde-wpp-escuro); }
 .botao-wpp svg { flex: none; }
+.botao-comprar { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 460px; min-height: 66px; margin: 22px auto 0;
+  padding: 16px 22px; border-radius: 16px; background: var(--destaque); color: #fff; font-weight: 800; font-size: 21px; line-height: 1.2; text-align: center;
+  text-decoration: none; cursor: pointer; box-shadow: 0 6px 0 #C24A08, 0 14px 30px rgba(255,107,26,.25); transition: transform .1s; }
+.botao-comprar { position: relative; min-height: 74px; padding: 18px 24px; text-wrap: balance; }
+.botao-comprar::before { content: ""; position: absolute; inset: 6px; border: 2px dashed #86F59F; border-radius: 11px; pointer-events: none; }
+.botao-comprar:active { transform: translateY(3px); box-shadow: 0 3px 0 #C24A08; }
 .sob-botao { font-size: 15px; color: var(--suave); margin-top: 14px; }
 
-/* ===== Topo ===== */
+/* ===== A · Atenção (topo) ===== */
 .topo { position: relative; overflow: hidden; padding: 28px 0 56px; background: linear-gradient(180deg, #EAF8F8 0%, #F7FCFC 60%, #fff 100%); }
 .topo::before { content: ""; position: absolute; right: -180px; top: -200px; width: 560px; height: 560px; border-radius: 50%;
   background: radial-gradient(closest-side, rgba(119,226,225,.55), rgba(119,226,225,0)); }
-.topo .logo { height: 40px; margin: 0 auto 26px; position: relative; }
 .foto-topo { position: relative; z-index: 32; display: block; width: 100%; height: auto; max-width: 560px; margin: 0 auto 28px;
   border: 5px solid #000; border-radius: 22px;
   box-shadow: 0 3px 6px rgba(0,20,20,.3), 0 18px 34px rgba(0,20,20,.32), 0 40px 80px rgba(0,20,20,.28); }
-.topo-grade { position: relative; display: grid; gap: 28px; align-items: center; }
-.selo { display: inline-block; background: var(--tinta); color: #fff; font-weight: 800; font-size: 13px; letter-spacing: .16em;
-  text-transform: uppercase; padding: 7px 14px; border-radius: 8px; margin-bottom: 16px; }
-.titulo { width: max-content; max-width: 100%; }
-.titulo .apoio { font-family: "League Gothic", sans-serif; text-transform: uppercase; line-height: 1; white-space: nowrap; display: block; }
-.titulo .hero { font-family: "Unbounded", sans-serif; font-weight: 900; text-transform: uppercase; white-space: nowrap; letter-spacing: -.045em; line-height: .98; display: block; }
-.titulo .hero span { display: block; width: max-content; padding: .3em .08em .1em; margin: -.3em -.08em -.1em;
+.titulo { position: relative; z-index: 32; width: max-content; max-width: 100%; }
+.titulo .linha { display: block; white-space: nowrap; width: max-content; }
+.titulo .hero { font-family: "Unbounded", sans-serif; font-weight: 900; text-transform: uppercase; letter-spacing: -.045em; line-height: .98;
+  padding: .3em .08em .1em; margin: -.3em -.08em -.1em;
   color: transparent; -webkit-background-clip: text; background-clip: text;
   background-image: linear-gradient(180deg, #0B1F20 0%, #12393A 60%, #0F5F5F 100%); }
-.titulo .hero span.wpp { color: var(--destaque); background: none; -webkit-background-clip: border-box; background-clip: border-box; text-shadow: .05em .035em 0 var(--ciano); }
-.subtitulo { font-size: 20px; color: var(--suave); margin: 18px 0 24px; max-width: 520px; }
-.subtitulo b { color: var(--tinta); }
-.icones { display: flex; align-items: center; gap: 14px; margin: 0 0 26px; }
-.icones svg { width: 58px; height: 58px; filter: drop-shadow(0 4px 6px rgba(0,40,30,.2)); }
-.icones .seta { width: 46px; height: 20px; filter: none; }
-.preco-topo { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-.preco-topo strong { font-family: "Unbounded", sans-serif; font-weight: 900; font-size: 40px; letter-spacing: -.03em; color: var(--tinta); }
-.preco-topo span { font-size: 15px; font-weight: 700; color: var(--suave); }
-.preco-topo .combo { display: block; width: 100%; font-size: 14px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--petroleo); margin-bottom: -4px; }
+.titulo .apoio { font-family: "League Gothic", sans-serif; text-transform: uppercase; line-height: 1.05; color: var(--petroleo); margin: .08em 0 .12em; }
+.titulo .botao-insta { font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-weight: 800; text-transform: none; letter-spacing: -.01em;
+  line-height: 1; color: #fff; background: #1877F2; border-radius: .22em; padding: .26em .7em .3em; margin: 0 0 .36em; text-align: center;
+  text-shadow: .045em .05em 0 #0B4FA8, 0 .08em .22em rgba(0,25,80,.45);
+  box-shadow: 0 .06em 0 #0E5BC4, 0 .18em .4em rgba(10,60,150,.3); }
+.titulo .wpp { color: var(--verde-wpp); background: none; -webkit-background-clip: border-box; background-clip: border-box; text-shadow: .05em .035em 0 var(--ciano); }
+.frases { list-style: none; padding: 0; margin: 22px 0 20px; display: grid; gap: 10px; }
+.frases li { position: relative; z-index: 32; display: flex; gap: 12px; align-items: flex-start; background: #fff; border: 2px solid var(--linha);
+  border-radius: 14px; padding: 12px 14px; font-size: 17px; line-height: 1.4; }
+.frases li i { flex: none; font-style: normal; width: 26px; height: 26px; border-radius: 50%; background: var(--verde-wpp); color: #fff;
+  display: grid; place-items: center; font-size: 14px; font-weight: 800; margin-top: 1px; }
+.frases li b { color: var(--tinta); }
+.frases li.forte { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+.frases li.forte b { color: var(--ciano); }
+.foto-senhora { aspect-ratio: 3 / 2; object-fit: cover; object-position: 60% 30%; }
+.se-voce { position: relative; z-index: 32; font-family: "League Gothic", sans-serif; text-transform: uppercase; font-weight: 400; font-size: clamp(34px, 11.5vw, 56px); line-height: 1; margin: 0; }
+.dor-topo { margin: 12px 0 20px; }
+.dor-topo li { align-items: center; font-weight: 700; }
+.alerta-ico { flex: none; width: 30px; height: 30px; }
+.preparei { position: relative; z-index: 32; margin: 0; background: var(--destaque); color: #fff; border-radius: 14px; padding: 16px 14px;
+  font-family: "League Gothic", sans-serif; text-transform: uppercase; text-align: center; font-size: clamp(24px, 8vw, 40px); line-height: 1; }
+.secao-celular .foto-topo { margin: 0 auto; max-width: 460px; }
+.texto-celular { position: relative; z-index: 33; min-width: 0; }
+@media (max-width: 859.98px) { /* no celular a imagem vem acima do título */
+  .secao-celular > .caixa { display: flex; flex-direction: column; }
+  .secao-celular .foto-topo { order: -1; margin-bottom: 28px; }
+}
+.texto-celular .titulo { margin: 0 auto; }
+.texto-celular .frases { margin-bottom: 0; }
+.ir-oferta { margin: 24px 0 0; text-align: center; }
+.texto-celular .frases li { align-items: center; font-weight: 700; }
+.apoio-topo { font-size: 18px; color: var(--suave); margin: 0 0 8px; }
+.apoio-topo b { color: var(--tinta); }
+.pequena { font-size: 15px; font-weight: 700; color: var(--petroleo); margin: 0 0 22px; }
+.botao-discreto { position: relative; z-index: 32; display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px;
+  border: 2px solid var(--tinta); color: var(--tinta); font-weight: 800; font-size: 17px; text-decoration: none; background: #fff; }
+.botao-discreto:active { transform: translateY(2px); }
+
 /* Janelinha do cupom (pede o número antes do WhatsApp) */
 .janela { position: fixed; inset: 0; z-index: 60; background: rgba(5,20,20,.62); display: flex; align-items: flex-end; justify-content: center;
   padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
@@ -117,67 +148,42 @@ p { margin: 0 0 16px; }
 .nota-cupom a { color: var(--suave); }
 .sem-numero { border: 0; background: none; font: inherit; font-size: 13px; color: #8AA3A4; text-decoration: underline; cursor: pointer; padding: 6px; }
 
-/* bloco de compra abaixo do combo (no computador, centralizado sob as duas colunas) */
-.compra { position: relative; margin-top: 28px; }
-@media (min-width: 860px) {
-  .compra { max-width: 460px; margin: 34px auto 0; text-align: center; }
-  .compra .preco-topo { justify-content: center; }
-  .compra .cupom { margin-left: auto; margin-right: auto; }
-}
-
-/* Cupom (ticket laranja): o destaque principal da oferta */
-.cupom { position: relative; z-index: 32; display: flex; align-items: center; gap: 14px; max-width: 460px; margin: 0 0 22px;
-  background: linear-gradient(135deg, #16A957, #0B7A3B); color: #fff; border-radius: 16px; padding: 16px 18px 16px 16px;
+/* Cupom (ticket verde) */
+.cupom { position: relative; z-index: 32; display: flex; align-items: center; gap: 10px; max-width: 460px; margin: 0 auto 18px;
+  background: linear-gradient(135deg, #16A957, #0B7A3B); color: #fff; border-radius: 16px; padding: 14px 14px 14px 12px;
   box-shadow: 0 12px 26px rgba(11,122,59,.35); overflow: hidden; text-align: left; }
 .cupom::before { content: ""; position: absolute; inset: 6px; border: 2px dashed rgba(255,255,255,.55); border-radius: 11px; pointer-events: none; }
 .cupom::after { content: ""; position: absolute; top: 0; bottom: 0; width: 60px; left: -80px; transform: skewX(-20deg);
   background: linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent); animation: brilho 3.2s ease-in-out infinite; }
 @keyframes brilho { 0%, 60% { left: -80px; } 100% { left: 110%; } }
-.cupom .icone { flex: none; font-size: 34px; line-height: 1; transform: rotate(-12deg); }
+.cupom .icone { flex: none; font-size: 26px; line-height: 1; transform: rotate(-12deg); }
 .cupom .texto { font-size: 17px; line-height: 1.3; font-weight: 600; }
 .cupom .texto b { font-weight: 800; }
-.cupom .riscado { white-space: nowrap; font-weight: 700; color: rgba(255,255,255,.82); text-decoration-thickness: 2px; text-decoration-color: #fff; }
-.cupom .valor { display: block; font-family: "Unbounded", sans-serif; font-weight: 900; font-size: clamp(30px, 10.5vw, 44px); line-height: 1; letter-spacing: -.03em;
+.cupom .valor { display: block; font-family: "Unbounded", sans-serif; font-weight: 900; font-size: clamp(26px, 8.6vw, 44px); line-height: 1; letter-spacing: -.03em;
   color: #fff; margin-top: 6px; white-space: nowrap; text-shadow: 0 3px 0 rgba(0,0,0,.2); }
 @media (prefers-reduced-motion: reduce) { .cupom::after { animation: none; display: none; } }
-.oferta .cupom { padding: 14px 14px 14px 12px; gap: 10px; }
-.oferta .cupom .icone { font-size: 26px; }
-.oferta .cupom .valor { font-size: clamp(26px, 8.6vw, 44px); }
-@media (max-width: 420px) { .oferta { padding-left: 16px; padding-right: 16px; } }
-/* O kit do topo: guias atrás, celular com a aula na frente, cartão de prompt */
-.kit { position: relative; width: 100%; max-width: 440px; aspect-ratio: 1 / 1.08; margin: 0 auto; }
-.kit .guia { position: absolute; width: 44%; border-radius: 12px; box-shadow: 0 2px 3px rgba(0,30,30,.25), 0 16px 34px rgba(0,30,30,.2); }
-.kit .g1 { left: 0; top: 6%; transform: rotate(-8deg); }
-.kit .g2 { right: 0; top: 2%; transform: rotate(7deg); }
-.kit .cel { position: absolute; left: 50%; top: 10%; width: 41%; aspect-ratio: 9 / 18.5; transform: translateX(-50%); z-index: 33;
-  border: 7px solid var(--tinta); border-radius: 26px; overflow: hidden; background: #fff;
-  box-shadow: 0 2px 4px rgba(0,30,30,.3), 0 24px 50px rgba(0,30,30,.3); }
-.kit .cel img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
-.kit .play { position: absolute; left: 50%; top: 46%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%;
-  background: var(--destaque); display: grid; place-items: center; box-shadow: 0 0 0 8px rgba(255,107,26,.25), 0 8px 18px rgba(0,0,0,.25); }
-.kit .play svg { margin-left: 3px; }
-.kit .rotulo { position: absolute; left: 8px; right: 8px; top: 8px; background: var(--tinta); color: #fff; font-size: 11px; font-weight: 800;
-  text-align: center; padding: 6px 4px; border-radius: 8px; letter-spacing: .02em; white-space: nowrap; overflow: hidden; }
-.kit .cartao-prompt { position: absolute; left: 0; bottom: 2%; width: 58%; z-index: 34; background: #fff; border: 2px dashed var(--petroleo);
-  border-radius: 14px; padding: 10px 12px 12px; box-shadow: 0 14px 30px rgba(0,30,30,.18); transform: rotate(-3deg); }
-.kit .cartao-prompt .n { display: block; font-size: 10px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--petroleo); margin-bottom: 4px; }
-.kit .cartao-prompt p { font-size: 12px; line-height: 1.35; margin: 0 0 8px; color: var(--tinta); }
-.kit .cartao-prompt .copiar { display: inline-block; background: var(--petroleo); color: #fff; font-size: 11px; font-weight: 800; padding: 5px 10px; border-radius: 7px; }
-.kit .tag { position: absolute; z-index: 34; background: var(--tinta); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: .08em;
-  text-transform: uppercase; padding: 6px 10px; border-radius: 8px; }
-.kit .t1 { right: 2%; bottom: 14%; transform: rotate(4deg); }
-
-/* selos do que vem no curso (abaixo do subtítulo) */
-.inclui { display: flex; flex-wrap: wrap; gap: 8px; margin: -6px 0 22px; padding: 0; list-style: none; }
-.inclui li { display: inline-flex; align-items: center; gap: 6px; background: #fff; border: 2px solid var(--linha); border-radius: 999px;
-  padding: 7px 12px; font-size: 15px; font-weight: 800; color: var(--tinta); position: relative; z-index: 32; }
-.inclui li i { font-style: normal; color: var(--petroleo); }
 
 /* ===== Vídeo ===== */
 .video { position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 26px auto 0; border-radius: 22px; overflow: hidden;
   background: var(--tinta); box-shadow: 0 18px 40px rgba(0,30,30,.22); border: 6px solid var(--tinta); }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .video .vazio { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: #D7F8FF; padding: 24px; font-size: 16px; }
+
+/* ===== A dor (lista para marcar) ===== */
+.dores { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 12px; text-align: left; }
+.dores button { position: relative; z-index: 32; width: 100%; display: flex; gap: 14px; align-items: flex-start; text-align: left; cursor: pointer;
+  background: #fff; border: 2px solid var(--linha); border-radius: 16px; padding: 16px; font: inherit; font-size: 17px; line-height: 1.45; color: var(--tinta);
+  transition: border-color .15s, background .15s; }
+.dores .caixinha { flex: none; width: 28px; height: 28px; border-radius: 8px; border: 3px solid var(--petroleo); display: grid; place-items: center;
+  color: #fff; font-weight: 800; font-size: 16px; margin-top: 1px; transition: background .15s; }
+.dores button[aria-pressed="true"] { border-color: var(--petroleo); background: #F2FBFB; }
+.dores button[aria-pressed="true"] .caixinha { background: var(--petroleo); }
+.dores button[aria-pressed="true"] .caixinha::after { content: "✓"; }
+.fecha-dor { margin-top: 26px; background: var(--tinta); color: #fff; border-radius: 20px; padding: 22px 20px; position: relative; z-index: 32; }
+.fecha-dor p { margin: 0 0 10px; color: #D7F8FF; }
+.fecha-dor p:first-child { font-family: "League Gothic", sans-serif; text-transform: uppercase; font-size: 32px; line-height: 1; color: #fff; }
+.fecha-dor p:first-child em { font-style: normal; color: var(--ciano); }
+.fecha-dor p:last-child { margin: 0; }
 
 /* ===== Para quem ===== */
 .fundo-gelo { background: var(--gelo); }
@@ -204,6 +210,17 @@ p { margin: 0 0 16px; }
 .telas figure { margin: 0; width: 46%; max-width: 220px; text-align: center; }
 .telas img { width: 100%; aspect-ratio: 9 / 15; object-fit: cover; object-position: top; border-radius: 18px; border: 5px solid var(--tinta); box-shadow: 0 12px 26px rgba(0,30,30,.2); }
 .telas figcaption { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--suave); margin-top: 10px; }
+.telas.geisa img { aspect-ratio: auto; height: auto; }
+.venda-geisa { margin: 22px auto 0; width: 62%; max-width: 280px; text-align: center; }
+.venda-geisa img { width: 100%; height: auto; border-radius: 18px; border: 5px solid var(--tinta); box-shadow: 0 12px 26px rgba(0,30,30,.2); position: relative; z-index: 32; }
+.venda-geisa figcaption { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--suave); margin-top: 10px; }
+.reservado { display: grid; place-items: center; width: 100%; aspect-ratio: 9 / 15; border-radius: 18px; border: 3px dashed #F0A070;
+  background: #FFF4EC; color: #A8400A; font-size: 14px; font-weight: 700; padding: 12px; position: relative; z-index: 32; }
+
+/* ===== Imagine ===== */
+.imagine { position: relative; z-index: 32; background: #fff; border-left: 6px solid var(--verde-wpp); border-radius: 0 18px 18px 0;
+  padding: 22px 22px; margin-top: 24px; text-align: left; box-shadow: 0 8px 24px rgba(0,60,60,.08); font-size: 19px; }
+.imagine p:last-child { margin: 0; }
 
 /* ===== O que recebe ===== */
 .itens { display: grid; gap: 14px; margin-top: 26px; }
@@ -232,23 +249,30 @@ p { margin: 0 0 16px; }
 .oferta > * { position: relative; }
 .oferta h2 { color: #fff; }
 .oferta h2 em { color: var(--ciano); }
+.aviso { text-align: left; background: #FFF4EC; color: var(--tinta); border-radius: 18px; padding: 20px 18px; margin: 22px 0; border: 3px solid var(--destaque); }
+.aviso p { font-size: 17px; margin: 0 0 12px; }
+.aviso p:last-child { margin: 0; font-weight: 800; }
+.aviso .alerta { display: inline-block; background: var(--destaque); color: #fff; font-weight: 800; letter-spacing: .12em; font-size: 14px;
+  padding: 4px 10px; border-radius: 6px; margin-right: 4px; }
+.aviso strong { color: #A8400A; }
 .oferta ul { list-style: none; padding: 0; margin: 22px auto; max-width: 420px; text-align: left; }
 .oferta li { padding: 8px 0 8px 34px; position: relative; font-size: 17px; border-bottom: 1px solid rgba(255,255,255,.1); }
 .oferta li::before { content: "✓"; position: absolute; left: 4px; color: var(--ciano); font-weight: 800; }
-.oferta .de { color: #9FB9BA; font-size: 18px; }
-.oferta .por { font-family: "Unbounded", sans-serif; font-weight: 900; font-size: clamp(54px, 14vw, 76px); letter-spacing: -.04em; line-height: 1; color: #fff; margin: 6px 0; }
-.oferta .por small { font-size: .4em; vertical-align: .9em; margin-right: 4px; }
-.oferta .prazo { display: inline-block; background: var(--destaque); color: #fff; font-weight: 800; font-size: 15px; padding: 6px 12px; border-radius: 8px; margin-bottom: 24px; }
+.oferta .de { color: #9FB9BA; font-size: 20px; font-weight: 700; margin-bottom: 12px; }
+.oferta .de s { text-decoration-thickness: 2px; }
+.oferta .prazo { display: inline-block; background: var(--destaque); color: #fff; font-weight: 800; font-size: 16px; padding: 8px 14px; border-radius: 10px;
+  margin-bottom: 22px; line-height: 1.3; }
 .oferta .sob-botao { color: #B9D3D4; }
-.pendente { background: #FFE1CF !important; color: #9A3A08 !important; }
+@media (max-width: 420px) { .oferta { padding-left: 16px; padding-right: 16px; } }
 
 /* ===== Perguntas ===== */
-details { background: #fff; border: 2px solid var(--linha); border-radius: 16px; padding: 0 18px; margin-bottom: 12px; }
+details { background: #fff; border: 2px solid var(--linha); border-radius: 16px; padding: 0 18px; margin-bottom: 12px; position: relative; z-index: 32; }
 summary { cursor: pointer; list-style: none; font-weight: 800; font-size: 18px; padding: 18px 30px 18px 0; position: relative; }
 summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; position: absolute; right: 0; top: 14px; font-size: 26px; color: var(--petroleo); font-weight: 800; }
 details[open] summary::after { content: "–"; }
 details p { color: var(--suave); font-size: 17px; }
+.ultimo { margin-top: 34px; text-align: center; }
 
 /* ===== Rodapé ===== */
 .rodape { padding: 40px 0 120px; text-align: center; font-size: 14px; color: var(--suave); }
@@ -257,50 +281,39 @@ details p { color: var(--suave); font-size: 17px; }
 .termos h3 { font-size: 15px; margin: 18px 0 6px; color: var(--tinta); }
 .termos p, .termos li { color: var(--suave); }
 
-/* Barra fixa no celular */
-.barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+/* Barra fixa no celular: só aparece da parte do Desejo em diante (o preço não aparece no começo) */
+.barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
   background: rgba(255,255,255,.96); box-shadow: 0 -6px 20px rgba(0,40,40,.12); display: flex; align-items: center; gap: 12px;
   transform: translateY(110%); transition: transform .3s; }
 .barra.ver { transform: none; }
 .barra .preco { flex: none; line-height: 1.1; }
 .barra .preco s { font-size: 12px; color: var(--suave); display: block; }
-.barra .preco small { display: block; font-size: 11px; font-weight: 800; color: var(--destaque); }
+.barra .preco small { display: block; font-size: 11px; font-weight: 800; color: #0B7A3B; }
 .barra .preco b { font-family: "Unbounded", sans-serif; font-weight: 900; font-size: 20px; color: #0B7A3B; white-space: nowrap; }
-.barra .preco small { color: #0B7A3B !important; }
-.barra .botao-wpp { min-height: 54px; font-size: 17px; padding: 10px 14px; box-shadow: 0 4px 0 var(--verde-wpp-escuro); }
+.barra .botao-wpp { max-width: 460px; margin: 0 auto; min-height: 54px; font-size: 17px; padding: 10px 14px; box-shadow: 0 4px 0 var(--verde-wpp-escuro); }
 
-/* ===== Masterização (mesma do site rickribeiroads.com, adaptada ao fundo claro) =====
-   grade de pontinhos + granulado fino por cima de tudo, bem leve, e luzes ciano nas seções.
-   Fotos, vídeo e botões ficam acima da textura (limpos). */
+/* ===== Masterização (mesma do site, fundo claro) ===== */
 body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 30;
   background-image: radial-gradient(rgba(15,148,148,0.09) 1px, transparent 1.4px); background-size: 7px 7px; mix-blend-mode: multiply; }
 body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 31; opacity: 0.09; mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
 section { background: radial-gradient(45% 55% at 100% 0%, rgba(119,226,225,.20), transparent 70%), #fff; }
 section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,226,225,.32), transparent 70%), var(--gelo); }
-.kit .guia, .telas img, .sobre img, .video, .botao-wpp, .oferta, .icones svg { position: relative; z-index: 32; }
-.kit .guia { position: absolute; }
-.barra { z-index: 40; }
+.telas img, .sobre img, .video, .botao-wpp, .oferta, .cartao, .item, .passo { position: relative; z-index: 32; }
 
 @media (min-width: 860px) {
   section { padding: 88px 0; }
-  .topo { padding: 34px 0 80px; }
-  .topo .logo { margin: 0 0 40px; }
-  /* Computador: duas linhas lado a lado. Linha 1 = imagem | título; linha 2 = combo | preço.
-     (No celular a ordem continua: imagem, título, combo, preço.) */
-  .topo > .caixa { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "foto texto" "kit compra";
-    column-gap: 56px; row-gap: 56px; align-items: center; }
-  .topo-grade { display: contents; }
-  .foto-topo { grid-area: foto; margin: 0; max-width: 100%; justify-self: center; }
-  .texto-topo { grid-area: texto; min-width: 0; }
-  .topo .kit { grid-area: kit; }
-  .topo .compra { grid-area: compra; margin: 0; justify-self: center; width: 100%; }
-  .kit { max-width: 470px; }
+  .topo { padding: 48px 0 80px; }
+  .topo > .caixa { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; align-items: center; }
+  .foto-topo { margin: 0; max-width: 100%; }
+  .foto-senhora { aspect-ratio: 4 / 5; }
+  .secao-celular > .caixa { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; align-items: center; }
+  .texto-topo { min-width: 0; }
   .placar { flex-wrap: nowrap; gap: 14px; }
   .placar strong { font-size: 38px; white-space: nowrap; }
   .placar small { white-space: nowrap; }
   .cartoes, .itens { grid-template-columns: 1fr 1fr; }
-  .passos { grid-template-columns: repeat(3, 1fr); }
+  .passos { grid-template-columns: 1fr 1fr; }
   .sobre { grid-template-columns: .8fr 1.2fr; gap: 48px; }
   .barra { display: none; }
   .rodape { padding-bottom: 40px; }
@@ -309,106 +322,138 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
 </head>
 <body>
 
-<!-- ===================== TOPO ===================== -->
+<!-- =====================================================================
+     A · ATENÇÃO (primeira tela) — sem preço
+     ===================================================================== -->
 <header class="topo">
   <div class="caixa">
-    <!-- Imagem de conexão (criada pelo Rick): conversa real de um cliente chegando pelo anúncio + o Rick; já traz o logo -->
-    <img class="foto-topo" src="img/topo-conexao-v3.jpg" width="1083" height="1452"
-         alt="Celular na mão com uma conversa no WhatsApp de um cliente que chegou por um anúncio do armário de cozinha">
-    <div class="topo-grade">
-      <div class="texto-topo">
-        <h1 class="titulo" id="titulo">
-          <span class="apoio" id="t-apoio">Como fazer</span>
-          <span class="hero" id="t-hero"><span>Anúncios</span><span>direto pelo</span><span class="wpp">WhatsApp</span></span>
-        </h1>
-        <p class="subtitulo">Aprenda a impulsionar anúncios direto pelo WhatsApp e atrair <b>novos clientes na sua cidade ou além</b>.
-          Os anúncios patrocinados aparecem no Instagram, Facebook e outros apps, <b>sem você precisar ter NENHUMA rede social.</b></p>
-        <ul class="inclui">
-          <li><i>▶</i> 2 aulas em vídeo simplificadas</li>
-          <li><i>📄</i> 2 guias com passo a passo rápido</li>
-          <li><i>📋</i> Prompts prontos para copiar e colar</li>
-        </ul>
-      </div>
-      <!-- O kit: aulas em vídeo (celular na frente) + 2 guias rápidos (atrás) + modelos de prompt (cartão) -->
-      <div class="kit" aria-hidden="true">
-        <img class="guia g1" src="img/capa-guia-1.jpg" alt="Capa do Guia rápido 1: como fazer anúncio direto pelo WhatsApp, passo a passo pelo celular">
-        <img class="guia g2" src="img/capa-guia-2.jpg" alt="Capa do Guia rápido 2: como criar imagens para anúncios com inteligência artificial grátis">
-        <div class="cel">
-          <img src="img/aula-video.jpg" alt="Tela da aula em vídeo: escolha do objetivo do anúncio da Meta, receber mensagens no WhatsApp">
-          <span class="rotulo">▶ Aula em vídeo</span>
-        </div>
-        <div class="cartao-prompt">
-          <span class="n">Prompt · copie e cole</span>
-          <p>Crie uma imagem de anúncio para o status do WhatsApp, usando a foto deste produto…</p>
-          <span class="copiar">✓ Copiado!</span>
-        </div>
-        <span class="tag t1">2 guias rápidos</span>
-      </div>
-    </div>
-    <!-- Preço + cupom + botão: logo abaixo do combo -->
-    <div class="compra">
-      <div class="preco-topo"><span class="combo">Combo de produtos por</span><strong>R$ 97,00</strong></div>
-      <div class="cupom"><span class="icone">🎟️</span>
-        <span class="texto"><b>Resgate agora um cupom especial pelo WhatsApp</b> e adquira tudo de <s class="riscado">R$ 97,00</s> por <span class="valor">R$ 37,00</span></span></div>
-      <a class="botao-wpp" data-cta="topo" href="#">
-        <svg width="28" height="28" viewBox="0 0 120 120" aria-hidden="true"><path transform="translate(120 0) scale(-1 1)" d="M60 14 a44 44 0 0 1 38 66 l6 22 -23 -6 a44 44 0 1 1 -21 -82 z" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M44 42 c-4 4 -5 10 -1 17 c5 11 13 19 24 24 c7 3 13 2 17 -1 l2 -5 -11 -6 -5 5 c-7 -2 -13 -8 -15 -15 l5 -5 -6 -11 z" fill="#fff"/></svg>
-        Resgatar meu cupom no WhatsApp</a>
-      <p class="sob-botao">A compra é feita comigo, numa conversa no WhatsApp. Pagamento por Pix.</p>
+    <!-- Foto PROVISÓRIA (Pexels 6874311), o Rick vai trocar -->
+    <img class="foto-topo foto-senhora" src="img/topo-senhora-provisoria.jpg" width="1400" height="933"
+         alt="Senhora olhando chateada para a tela do celular">
+    <div class="texto-topo">
+      <h1 class="se-voce">Você já passou por isso?</h1>
+      <ul class="frases dor-topo">
+        <li><svg class="alerta-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L22 20.5 H2 Z" fill="#FFD21F" stroke="#FFD21F" stroke-width="3" stroke-linejoin="round"/><path d="M12 9v5.5" stroke="#0B1F20" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="#0B1F20"/></svg><span>Sente que, quando posta, pouca gente vê</span></li>
+        <li><svg class="alerta-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L22 20.5 H2 Z" fill="#FFD21F" stroke="#FFD21F" stroke-width="3" stroke-linejoin="round"/><path d="M12 9v5.5" stroke="#0B1F20" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="#0B1F20"/></svg><span>Gostaria de vender pela internet mas acha complicado</span></li>
+        <li><svg class="alerta-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L22 20.5 H2 Z" fill="#FFD21F" stroke="#FFD21F" stroke-width="3" stroke-linejoin="round"/><path d="M12 9v5.5" stroke="#0B1F20" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="#0B1F20"/></svg><span>Está cansada de pedir ajuda para pessoas mais jovens</span></li>
+        <li><svg class="alerta-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L22 20.5 H2 Z" fill="#FFD21F" stroke="#FFD21F" stroke-width="3" stroke-linejoin="round"/><path d="M12 9v5.5" stroke="#0B1F20" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="#0B1F20"/></svg><span>Sente que o WhatsApp é o único app que você tem facilidade em usar</span></li>
+        <li><svg class="alerta-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L22 20.5 H2 Z" fill="#FFD21F" stroke="#FFD21F" stroke-width="3" stroke-linejoin="round"/><path d="M12 9v5.5" stroke="#0B1F20" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="#0B1F20"/></svg><span>Gostaria que seus posts fossem vistos nas Redes Sociais, mas sente dificuldade em usá-las</span></li>
+        <li><svg class="alerta-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L22 20.5 H2 Z" fill="#FFD21F" stroke="#FFD21F" stroke-width="3" stroke-linejoin="round"/><path d="M12 9v5.5" stroke="#0B1F20" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="#0B1F20"/></svg><span>Quando entra o assunto "seguidores na rede social" você fica perdida e desanimada</span></li>
+      </ul>
+      <p class="preparei">Calma! Eu tenho algo pra você</p>
     </div>
   </div>
 </header>
 
-<!-- ===================== TRECHO ===================== -->
-<section>
-  <div class="estreita centro">
-    <span class="etiqueta">Antes de comprar, espie</span>
-    <h2>Veja um <em>trecho das aulas</em></h2>
-    <p style="margin-top:14px">Assim você sabe exatamente como eu ensino: devagar, na tela do celular, mostrando onde tocar.</p>
-    <div class="video" id="trecho"><div class="vazio">O trecho da aula aparece aqui<br>(falta o link do YouTube)</div></div>
+<!-- Seção 2: título + print do WhatsApp -->
+<section class="secao-celular">
+  <div class="caixa">
+    <div class="texto-celular">
+      <h2 class="titulo" id="titulo" aria-label="Impulsione seus posts usando apenas seu WhatsApp">
+        <span class="linha botao-insta" aria-hidden="true">Impulsione seus posts</span>
+        <span class="linha hero" aria-hidden="true">usando apenas seu</span>
+        <span class="linha hero wpp" aria-hidden="true">WhatsApp</span>
+      </h2>
+      <ul class="frases">
+        <li><i aria-hidden="true">✓</i><span>Você mesma faz, sozinha, de forma totalmente descomplicada</span></li>
+        <li><i aria-hidden="true">✓</i><span>Tudo feito e controlado 100% pelo seu WhatsApp. Nada mais que isso!</span></li>
+        <li><i aria-hidden="true">✓</i><span>Você posta no WhatsApp e aparece automaticamente no Instagram, Facebook e outros apps</span></li>
+        <li><i aria-hidden="true">✓</i><span>Alcança centenas de pessoas, muito além dos seus contatos, sem precisar de nenhum seguidor</span></li>
+        <li><i aria-hidden="true">✓</i><span>Com apenas R$ 6 seu post atinge de 300 a 1000 pessoas interessadas no seu anúncio</span></li>
+      </ul>
+      <p class="ir-oferta"><a class="botao-discreto" href="#oferta">Já quero aprender →</a></p>
+    </div>
+    <img class="foto-topo" src="img/topo-conexao-v3.jpg" width="1083" height="1452" loading="lazy"
+         alt="Celular na mão com uma conversa no WhatsApp de um cliente que chegou por um anúncio do armário de cozinha">
   </div>
 </section>
 
-<!-- ===================== PARA QUEM ===================== -->
+<!-- =====================================================================
+     R · RETENÇÃO
+     ===================================================================== -->
+
+<!-- 2. Para quem é -->
 <section class="fundo-gelo">
   <div class="caixa">
     <div class="estreita centro" style="padding:0">
       <span class="etiqueta">Para quem é</span>
-      <h2>Feito para quem <em>não é da internet</em></h2>
+      <h2>Feito para quem não tem <em>experiência com internet</em></h2>
     </div>
     <div class="cartoes">
-      <div class="cartao"><span class="emoji">🏪</span><div><b>Tem um comércio ou vende em casa</b><span>Doces, roupas, cosméticos, artesanato, comida, móveis usados…</span></div></div>
+      <div class="cartao"><span class="emoji">🏪</span><div><b>Tem um comércio ou vende em casa</b><span>Doces, roupas, cosméticos, artesanato, comida, itens usados…</span></div></div>
       <div class="cartao"><span class="emoji">🛠️</span><div><b>Presta um serviço</b><span>Jardineiro, manicure, eletricista, costureira, professor particular…</span></div></div>
       <div class="cartao"><span class="emoji">📵</span><div><b>Não tem (nem quer ter) rede social</b><span>Tudo é feito pelo WhatsApp Business, que você já sabe usar.</span></div></div>
-      <div class="cartao"><span class="emoji">🤝</span><div><b>Acha tudo isso complicado</b><span>Eu mostro tela por tela, onde tocar. Sem palavra difícil.</span></div></div>
+      <div class="cartao"><span class="emoji">🤝</span><div><b>Acha tudo isso complicado</b><span>Eu mostro tela por tela, onde tocar.</span></div></div>
     </div>
   </div>
 </section>
 
-<!-- ===================== PROVA ===================== -->
+<!-- 3. Espie a aula -->
 <section>
   <div class="estreita centro">
+    <span class="etiqueta">Espie a aula</span>
+    <h2>Veja como <em>eu ensino</em></h2>
+    <p style="margin-top:14px">Devagar, na tela do celular, mostrando onde tocar. Assista a um trecho de 3 minutos:</p>
+    <div class="video" id="trecho"><div class="vazio">O trecho da aula aparece aqui</div></div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     D · DESEJO
+     ===================================================================== -->
+
+<!-- 1. A prova -->
+<section class="fundo-gelo" id="desejo">
+  <div class="estreita centro">
     <span class="etiqueta">Funciona mesmo?</span>
-    <h2>Nessa aula, fiz um anúncio simples, <em>mostrando na prática os clientes que chegaram</em></h2>
-    <p style="margin-top:14px">Para provar, fiz um anúncio de propósito bem simples, consegui <b>8 conversas de clientes interessados</b>
-      e fechei <b>uma venda de R$ 600,00</b>, investindo apenas <b>R$ 14,36</b> ao todo.</p>
+    <h2>Antes de te mostrar, <em>eu testei</em></h2>
+    <p class="lead"><b>Comigo, com a minha mãe, com os meus amigos e até com clientes. Todos venderam!</b></p>
+    <p>Para te provar o quanto é fácil e eficiente, fiz de propósito um anúncio <b>BEM SIMPLES</b>, de um armário usado.</p>
     <div class="placar">
-      <div><strong>R$ 14,36</strong><small>gastos em 2 dias</small></div>
+      <div><strong>R$ 14,36</strong><small>em 2 dias</small></div>
       <span class="seta">→</span>
-      <div><strong class="laranja">8</strong><small>conversas no WhatsApp</small></div>
+      <div><strong class="laranja">6</strong><small>conversas de interessados</small></div>
       <span class="seta">→</span>
-      <div><strong class="verde">1 venda</strong><small>de R$ 600,00</small></div>
+      <div><strong class="verde">1 venda</strong><small>de R$ 500</small></div>
     </div>
     <div class="telas">
       <figure><img src="img/prova-anuncio.jpg" alt="Exemplo real: prévia do anúncio de um armário de cozinha usado, com botão Enviar mensagem"><figcaption>O anúncio</figcaption></figure>
-      <figure><img src="img/prova-resultado.jpg" alt="Exemplo real: detalhes do anúncio do armário, com valor total gasto de R$ 14,36"><figcaption>O resultado</figcaption></figure>
+      <figure><img src="img/prova-conversas.jpg" style="object-fit:contain; background:#fff" alt="Exemplo real: lista de conversas no WhatsApp Business com a etiqueta Anúncio Armário, 6 conversas de pessoas interessadas, com telefones e fotos protegidos"><figcaption>O resultado</figcaption></figure>
     </div>
-    <p style="margin-top:22px; font-size:16px; color:var(--suave)">Pessoas da cidade que não me conheciam, chamando para perguntar.
-      E o armário foi vendido por <b style="color:var(--tinta)">R$ 600,00</b>. Cada negócio tem o seu resultado, mas o caminho é este.</p>
+    <p style="margin-top:22px">Pessoas que não me conheciam chamando no WhatsApp para perguntar. Só precisei disso: um anúncio simples, feito pelo celular.</p>
+    <p style="font-size:15px; color:var(--suave)">Cada um tem o seu resultado, mas o caminho é o mesmo para qualquer um.</p>
   </div>
 </section>
 
-<!-- ===================== O QUE RECEBE ===================== -->
+<!-- 2. Depoimento (Geisa) -->
+<section>
+  <div class="estreita centro">
+    <span class="etiqueta">Depoimento</span>
+    <h2>Mais um caso real para te provar <em>como é simples</em></h2>
+    <p class="lead">Olha os anúncios da minha amiga Geisa. Ela vende doces.</p>
+    <!-- Prints da Geisa (originais em prints-geisa\). No print da venda, número e foto da cliente borrados. -->
+    <div class="telas geisa" style="margin-top:22px">
+      <figure><img src="img/geisa-depoimento-1.jpg" width="540" height="930" loading="lazy" alt="Conversa no WhatsApp: a Geisa conta que fechou uma venda pelo anúncio e passa os números: 72 reais investidos, 9 dias de anúncio, 8 conversas e 2 vendas"><figcaption>Os números dela</figcaption></figure>
+      <figure><img src="img/geisa-depoimento-2.jpg" width="540" height="895" loading="lazy" alt="Conversa no WhatsApp: a Geisa diz que as vendas já pagaram o anúncio e que a venda do dia foi de 300 reais"><figcaption>Venda de R$&nbsp;300,00</figcaption></figure>
+    </div>
+    <figure class="venda-geisa"><img src="img/geisa-venda.jpg" width="540" height="1028" loading="lazy" alt="Conversa no WhatsApp de uma cliente nova encomendando 17 panetones da Geisa"><figcaption>A cliente nova pedindo 17 panetones</figcaption></figure>
+  </div>
+</section>
+
+<!-- 3. Imagine -->
 <section class="fundo-gelo">
+  <div class="estreita centro">
+    <span class="etiqueta">Imagine</span>
+    <h2>Imagine <em>amanhã mesmo</em></h2>
+    <div class="imagine">
+      <p>Você abre o WhatsApp e tem mensagens de <b>gente nova</b> perguntando preço, horário e endereço.</p>
+      <p>Gente que nunca tinha ouvido falar de você, e que chegou por um anúncio que <b>você mesma fez</b>, em poucos minutos, pelo celular.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. O que você recebe -->
+<section>
   <div class="caixa">
     <div class="estreita centro" style="padding:0">
       <span class="etiqueta">O que você recebe</span>
@@ -419,57 +464,30 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
       <div class="item"><span class="n">▶</span><div><b>Aula Bônus · A imagem do anúncio (15 min)</b><span>Como criar a imagem com a IA grátis do Google, a partir de uma foto do celular.</span></div></div>
       <div class="item"><span class="n">📄</span><div><b>Guia Rápido 1 · tela por tela</b><span>Só os prints, com o botão certo marcado. Para consultar na hora de anunciar.</span></div></div>
       <div class="item"><span class="n">📄</span><div><b>Guia Rápido 2 · imagens com IA</b><span>O passo a passo da imagem, do Modo IA até a foto na sua galeria.</span></div></div>
-      <div class="item"><span class="n">📋</span><div><b>Modelos para copiar e colar</b><span>Os textos prontos para a IA e para a mensagem de boas-vindas. Um toque e pronto.</span></div></div>
+      <div class="item"><span class="n">📋</span><div><b>Modelos para copiar e colar</b><span>Os textos prontos para a IA e para a mensagem de boas-vindas.</span></div></div>
       <div class="item"><span class="n">💬</span><div><b>Ajuda pelo WhatsApp</b><span>Travou em algum passo? Me chama que eu te ajudo.</span></div></div>
     </div>
   </div>
 </section>
 
-<!-- ===================== COMO FUNCIONA ===================== -->
-<section>
-  <div class="caixa">
-    <div class="estreita centro" style="padding:0">
-      <span class="etiqueta">Como funciona a compra</span>
-      <h2>Simples, pelo <em>WhatsApp</em></h2>
-    </div>
-    <div class="passos">
-      <div class="passo"><b>Me chame no WhatsApp</b><span>Toque no botão verde. A mensagem já vai pronta.</span></div>
-      <div class="passo"><b>Pague por Pix</b><span>Eu te mando a chave e você me envia o comprovante.</span></div>
-      <div class="passo"><b>Receba o acesso</b><span>Você entra nas aulas com <b>o seu próprio número de WhatsApp</b>. Sem senha para lembrar.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== SOBRE ===================== -->
-<section class="fundo-gelo">
-  <div class="caixa sobre">
-    <img src="img/rick-celular.webp" alt="Rick Ribeiro mexendo no celular" loading="lazy">
-    <div>
-      <span class="etiqueta">Quem vai te ensinar</span>
-      <h2>Prazer, eu sou o <em>Rick</em></h2>
-      <p style="margin-top:14px">Sou gestor de tráfego, já atendi <b>centenas de negócios</b> fazendo anúncios sempre focados em gerar
-        mais clientes e mais vendas.</p>
-      <p>Nessas aulas eu deixei de lado tudo o que é complicado e mostro só o caminho mais simples, o que <b>qualquer pessoa</b>
-        consegue fazer com o celular na mão.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== OFERTA ===================== -->
-<section id="oferta">
+<!-- =====================================================================
+     A · AÇÃO (agora sim, o preço)
+     ===================================================================== -->
+<section class="fundo-gelo" id="oferta">
   <div class="estreita">
     <div class="oferta">
-      <span class="etiqueta" style="color:var(--ciano)">Tudo isso por</span>
-      <h2>Comece a anunciar <em>hoje</em></h2>
+      <h2>Comece <em>hoje mesmo</em></h2>
+      <!-- Botão da Hotmart: o link entra em LINK_HOTMART, no script lá embaixo -->
+      <a class="botao-comprar" id="botao-hotmart">Compre agora por R$&nbsp;97 na&nbsp;Hotmart</a>
       <ul>
-        <li>Aula 1 + Aula Bônus em vídeo</li>
-        <li>Guia Rápido 1 e Guia Rápido 2</li>
+        <li>Aula 1 + Aula Bônus</li>
+        <li>Guias Rápidos 1 e 2</li>
         <li>Modelos para copiar e colar</li>
         <li>Ajuda pelo WhatsApp</li>
       </ul>
-      <div class="por" style="margin-bottom:20px"><small>R$</small>97,00</div>
-      <div class="cupom" style="margin:0 auto 22px"><span class="icone">🎟️</span>
-        <span class="texto"><b>Resgate agora um cupom especial pelo WhatsApp</b> e adquira tudo de <s class="riscado">R$ 97,00</s> por <span class="valor">R$ 37,00</span></span></div>
+      <p class="de">De <s>R$ 97,00</s></p>
+      <div class="cupom"><span class="icone">🎟️</span>
+        <span class="texto"><b>Resgate um cupom especial pelo WhatsApp</b> e leve tudo por <span class="valor">R$ 37,00</span></span></div>
       <div><a class="botao-wpp" data-cta="oferta" href="#">
         <svg width="28" height="28" viewBox="0 0 120 120" aria-hidden="true"><path transform="translate(120 0) scale(-1 1)" d="M60 14 a44 44 0 0 1 38 66 l6 22 -23 -6 a44 44 0 1 1 -21 -82 z" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M44 42 c-4 4 -5 10 -1 17 c5 11 13 19 24 24 c7 3 13 2 17 -1 l2 -5 -11 -6 -5 5 c-7 -2 -13 -8 -15 -15 l5 -5 -6 -11 z" fill="#fff"/></svg>
         Resgatar meu cupom no WhatsApp</a></div>
@@ -478,8 +496,39 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
   </div>
 </section>
 
-<!-- ===================== PERGUNTAS ===================== -->
+<!-- Quem vai te ensinar (veio para cá em 26/12) -->
+<section>
+  <div class="caixa sobre">
+    <img src="img/rick-celular.webp" alt="Rick Ribeiro mexendo no celular" loading="lazy">
+    <div>
+      <span class="etiqueta">Quem vai te ensinar</span>
+      <h2>Prazer, eu sou o <em>Rick</em></h2>
+      <p style="margin-top:14px">Sou gestor de tráfego. Já atendi <b>centenas de negócios</b>, fazendo anúncios sempre focados em gerar
+        mais clientes e mais vendas.</p>
+      <p>Nessas aulas eu deixei de lado tudo o que é complicado e mostro só o caminho mais simples, o que <b>qualquer pessoa</b>
+        consegue fazer com o celular na mão.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Como funciona a compra -->
 <section class="fundo-gelo">
+  <div class="caixa">
+    <div class="estreita centro" style="padding:0">
+      <span class="etiqueta">Como funciona a compra</span>
+      <h2>Simples, do <em>seu jeito</em></h2>
+    </div>
+    <div class="passos">
+      <div class="passo"><b>Clique no botão Comprar</b><span>Adquira as aulas direto na Hotmart.</span></div>
+      <div class="passo"><b>Quer comprar com desconto especial?</b><span>Me chame no WhatsApp. Toque no botão verde. A mensagem já vai pronta.</span></div>
+      <div class="passo"><b>Pague por Pix</b><span>Eu te mando a chave e você me envia o comprovante.</span></div>
+      <div class="passo"><b>Receba o acesso</b><span>Você entra nas aulas com <b>o seu próprio número de WhatsApp</b>. Sem senha para lembrar.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Perguntas + 4. Último botão -->
+<section>
   <div class="estreita">
     <div class="centro"><span class="etiqueta">Perguntas</span><h2 style="margin-bottom:26px">Ficou alguma <em>dúvida?</em></h2></div>
     <details><summary>Preciso ter Instagram ou Facebook?</summary><p>Não. Tudo é feito pelo WhatsApp Business. O anúncio aparece no Instagram e no Facebook das pessoas, mas você não precisa ter perfil em nenhum dos dois.</p></details>
@@ -488,6 +537,13 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
     <details><summary>Funciona no iPhone?</summary><p>Sim. O WhatsApp Business existe para Android e iPhone. As telas podem mudar um pouquinho, mas os passos são os mesmos.</p></details>
     <details><summary>Como eu recebo as aulas?</summary><p>Depois do Pix, eu te mando o link da sua área de aulas. Você entra digitando o seu número de WhatsApp. Lá estão os vídeos, os guias e os modelos.</p></details>
     <details><summary>Preciso pagar alguma ferramenta?</summary><p>Não. O WhatsApp Business e a IA do Google que usamos para criar as imagens são gratuitos. O único gasto é o valor que você decidir colocar no anúncio.</p></details>
+
+    <div class="ultimo">
+      <p>Ficou alguma dúvida? Me chama no WhatsApp que eu te respondo.</p>
+      <a class="botao-wpp" data-cta="final" href="#">
+        <svg width="28" height="28" viewBox="0 0 120 120" aria-hidden="true"><path transform="translate(120 0) scale(-1 1)" d="M60 14 a44 44 0 0 1 38 66 l6 22 -23 -6 a44 44 0 1 1 -21 -82 z" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M44 42 c-4 4 -5 10 -1 17 c5 11 13 19 24 24 c7 3 13 2 17 -1 l2 -5 -11 -6 -5 5 c-7 -2 -13 -8 -15 -15 l5 -5 -6 -11 z" fill="#fff"/></svg>
+        Resgatar meu cupom no WhatsApp</a>
+    </div>
   </div>
 </section>
 
@@ -538,26 +594,25 @@ section.fundo-gelo { background: radial-gradient(55% 60% at 0% 100%, rgba(119,22
   </form>
 </div>
 
-<!-- Barra fixa (celular): aparece depois do topo -->
+<!-- Barra fixa (celular): aparece só da prova em diante -->
 <div class="barra" id="barra">
-  <div class="preco"><s>R$ 97,00</s><small>🎟️ com cupom</small><b>R$ 37,00</b></div>
-  <a class="botao-wpp" data-cta="barra" href="#">Resgatar cupom</a>
+  <a class="botao-wpp" href="#oferta">Compre e comece agora mesmo</a>
 </div>
 
 <script>
 /* =========================================================================
-   CONFIGURAÇÃO
+   CONFIGURAÇÃO (igual à página v6)
    ========================================================================= */
 var WHATSAPP = '556399457700';
 var MENSAGEM = 'Olá, gostaria de resgatar o cupom e adquirir as aulas de anúncios pelo WhatsApp';
-var TRECHO_YOUTUBE = 'jp26Xq-nL8Y'; // id do vídeo do trecho de 3 min no YouTube (https://youtu.be/jp26Xq-nL8Y)
+var TRECHO_YOUTUBE = 'jp26Xq-nL8Y'; // trecho de 3 min (https://youtu.be/jp26Xq-nL8Y)
 var GADS_CONVERSAO = 'AW-513352705/TjzgCLSRkrkdEIHI5PQB';   // conversão "Site - Clique no WhatsApp"
 var GADS_LEAD = 'AW-513352705/QoqqCLGRkrkdEIHI5PQB';        // conversão "Site - Lead formulário"
 var PIXEL_ID = '3487597731470490';
-// Webhook do cenário do curso no Make ("Rick: Aulas de anuncio com WhatsApp" → API de Conversões, pixel do curso).
-// O cenário só trata como evento do site o que chega com origem "aulas-whatsapp".
 var WEBHOOK = 'https://hook.us2.make.com/u9npf37tukexv2u4ylc2xu71ya89ry3u';
 var ORIGEM = 'aulas-whatsapp';
+var LINK_HOTMART = ''; // FALTA: colar aqui o link da Hotmart (vazio = o botão "Compre agora" não abre nada)
+if (LINK_HOTMART) document.getElementById('botao-hotmart').href = LINK_HOTMART;
 // No computador (localhost/arquivo) nada é enviado ao Make: os eventos só aparecem no console.
 var LOCAL = /^(localhost|127\.0\.0\.1|)$/.test(location.hostname);
 
@@ -609,7 +664,7 @@ var erroTel = document.getElementById('erro-cupom');
 var localCta = '';
 
 function soDigitos(t) { return String(t || '').replace(/\D/g, ''); }
-function numeroValido(t) {                    // DDD + número, com ou sem o 9 (sem 55)
+function numeroValido(t) {
   var d = soDigitos(t);
   if (d.length >= 12 && d.indexOf('55') === 0) d = d.slice(2);
   d = d.replace(/^0+/, '');
@@ -641,7 +696,7 @@ function irParaWhatsApp() {
 function intencao(telefone) {
   var id = novoId();
   try {
-    if (telefone) fbq('init', PIXEL_ID, { ph: '55' + telefone });   // a Meta criptografa antes de enviar
+    if (telefone) fbq('init', PIXEL_ID, { ph: '55' + telefone });
     fbq('track', 'InitiateCheckout', { content_name: 'Aulas anúncio WhatsApp', currency: 'BRL', value: 37, local: localCta }, { eventID: id });
   } catch (e) {}
   try {
@@ -669,6 +724,10 @@ document.getElementById('form-cupom').addEventListener('submit', function (ev) {
 });
 document.getElementById('sem-numero').addEventListener('click', function () { intencao(''); irParaWhatsApp(); });
 
+/* ---------------- Lista da dor: tocar marca/desmarca ---------------- */
+document.querySelectorAll('.dores button').forEach(function (b) {
+  b.addEventListener('click', function () { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); });
+});
 
 /* ---------------- Trecho da aula ---------------- */
 if (TRECHO_YOUTUBE) {
@@ -676,23 +735,25 @@ if (TRECHO_YOUTUBE) {
     '?rel=0&modestbranding=1&playsinline=1" title="Trecho da aula" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
 }
 
-/* ---------------- Título em logotipo (mesma regra da capa dos guias) ---------------- */
+/* ---------------- Título em logotipo: todas as linhas na mesma largura ---------------- */
 function encaixarTitulo() {
   var t = document.getElementById('titulo');
-  var larg = Math.min(t.parentElement.clientWidth, 560);
-  var h = document.getElementById('t-hero').children;
+  if (!t) return;
+  var larg = Math.min(t.parentElement.clientWidth, 520);
   function fit(el, w) { el.style.fontSize = '100px'; el.style.fontSize = (100 * w / el.getBoundingClientRect().width).toFixed(2) + 'px'; }
-  fit(h[0], larg); fit(h[2], larg);
-  fit(h[1], larg);   // "DIRETO PELO" também fecha na mesma largura (as três linhas formam um bloco)
-  fit(document.getElementById('t-apoio'), larg * 0.5);
+  t.querySelectorAll('.linha').forEach(function (el) { fit(el, el.classList.contains('botao-insta') ? larg : larg); });
 }
+encaixarTitulo();
 document.fonts.ready.then(encaixarTitulo);
+window.addEventListener('load', encaixarTitulo);
 window.addEventListener('resize', encaixarTitulo);
 
-/* ---------------- Barra fixa e ViewContent ---------------- */
-var barra = document.getElementById('barra'), vc = false;
+/* ---------------- Barra fixa (só da prova em diante) e ViewContent ---------------- */
+var barra = document.getElementById('barra'), desejo = document.getElementById('desejo'), vc = false;
 function aoRolar() {
-  barra.classList.toggle('ver', window.scrollY > window.innerHeight * 0.9);
+  var o = document.getElementById('oferta').getBoundingClientRect();
+  var naOferta = o.top < window.innerHeight * 0.8 && o.bottom > window.innerHeight * 0.4; // na oferta a barra some, para não cobrir os botões
+  barra.classList.toggle('ver', !naOferta && desejo.getBoundingClientRect().top < window.innerHeight * 0.5);
   var h = document.documentElement;
   if (!vc && (h.scrollTop + innerHeight) / h.scrollHeight >= 0.5) { vc = true; try { fbq('track', 'ViewContent', { content_name: 'Aulas anúncio WhatsApp' }); } catch (e) {} }
 }
