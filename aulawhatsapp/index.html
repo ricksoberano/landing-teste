@@ -216,9 +216,10 @@ p { margin: 0 0 16px; }
 .venda-geisa { margin: 22px auto 0; width: 62%; max-width: 280px; text-align: center; }
 .venda-geisa img { width: 100%; height: auto; border-radius: 18px; border: 5px solid var(--tinta); box-shadow: 0 12px 26px rgba(0,30,30,.2); position: relative; z-index: 32; }
 .venda-geisa figcaption { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--suave); margin-top: 10px; }
-@media (max-width: 859.98px) { /* no celular, os prints da Geisa ficam grandes, um abaixo do outro */
-  .telas.geisa { flex-direction: column; align-items: center; gap: 26px; }
-  .telas.geisa figure, .venda-geisa { width: 100%; max-width: 360px; }
+@media (max-width: 859.98px) { /* no celular, os prints (armário e Geisa) ficam grandes, um abaixo do outro */
+  .telas { flex-direction: column; align-items: center; gap: 26px; }
+  .telas figure, .venda-geisa { width: 100%; max-width: 360px; }
+  .telas img { aspect-ratio: auto; height: auto; }
   .venda-geisa { margin-top: 26px; }
 }
 .reservado { display: grid; place-items: center; width: 100%; aspect-ratio: 9 / 15; border-radius: 18px; border: 3px dashed #F0A070;
